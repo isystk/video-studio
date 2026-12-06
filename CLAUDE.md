@@ -91,7 +91,7 @@ make render COMP=Sample OUT=output/xxx.mp4       # Composition の ID を指定�
 - 縦型 9:16（1080×1920）をプロンプトに明記する。
 - `Root.tsx` では `React.lazy` を使わず、直接 import する（使うと React error #306）。
 - 素材・ツールの利用条件（Remotion・VOICEVOX・BGM・生成映像）は README の「素材とライセンスの注意」を参照。
-- `.claude/skills/remotion-*`（Remotion 公式のスキル14個）は `~/projects/isystk-biz-ops/.claude/skills/` からシンボリックリンクで参照されている。削除・移動・リネームするとリンクが切れる。
+- `.claude/skills/remotion-*`（Remotion 公式のスキル14個）はこのリポジトリで開始したセッションから만読み込まれる。他のリポジトリのセッションからこのリポジトリを触るときには参照されない。
 
 ## よくあるエラー
 
